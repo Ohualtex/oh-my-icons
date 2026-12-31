@@ -1,6 +1,6 @@
 # oh-my-icons
 
-A zero-dependency, pure SVG icon pack featuring **outline**, **solid**, and **color** styles on a consistent `24x24` grid.
+A zero-dependency, pure SVG icon pack featuring **outline** and **color** styles on a consistent `24x24` grid.
 
 ## Directory Structure
 
@@ -8,7 +8,6 @@ A zero-dependency, pure SVG icon pack featuring **outline**, **solid**, and **co
 oh-my-icons/
 ├── icons/
 │   ├── outline/   # Minimalist stroke-based icons (24x24, #ffffff)
-│   ├── solid/     # Filled silhouette icons (24x24, #ffffff)
 │   └── color/     # Multi-color and developer/editor-inspired icons
 ├── CONTRIBUTING.md
 ├── LICENSE

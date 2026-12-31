@@ -4,22 +4,21 @@ Thank you for your interest in contributing to `oh-my-icons`! Follow these guide
 
 ## SVG Design Standards
 
-| Property | `outline` | `solid` | `color` |
-| :--- | :--- | :--- | :--- |
-| **Grid (`viewBox`)** | `0 0 24 24` | `0 0 24 24` | `0 0 24 24` |
-| **Dimensions** | `width="24" height="24"` | `width="24" height="24"` | `width="24" height="24"` |
-| **Color** | `fill="none" stroke="#ffffff"` | `fill="#ffffff"` | Explicit hex colors / gradients |
-| **Stroke Width** | `stroke-width="2"` | — | Flexible |
-| **Stroke Ends** | `stroke-linecap="round" stroke-linejoin="round"` | — | Flexible |
+| Property | `outline` | `color` |
+| :--- | :--- | :--- |
+| **Grid (`viewBox`)** | `0 0 24 24` | `0 0 24 24` |
+| **Dimensions** | `width="24" height="24"` | `width="24" height="24"` |
+| **Color** | `fill="none" stroke="#ffffff"` | Explicit hex colors / gradients |
+| **Stroke Width** | `stroke-width="2"` | Flexible |
+| **Stroke Ends** | `stroke-linecap="round" stroke-linejoin="round"` | Flexible |
 
 ## File Naming & Placement
 
 - Use lowercase `kebab-case` for all filenames (e.g., `clipboard-check.svg`, `file-code.svg`).
 - Place each icon in the matching style directory:
   - `icons/outline/`
-  - `icons/solid/`
   - `icons/color/`
-- Do **not** append style suffixes like `-outline` or `-solid` to filenames; the parent folder already defines the style.
+- Do **not** append style suffixes like `-outline` or `-color` to filenames; the parent folder already defines the style.
 
 ## Checklist Before Submitting
 
